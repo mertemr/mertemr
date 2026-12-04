@@ -1,20 +1,20 @@
 <div align="center">
 
 <h3>Mert Emir</h3>
-<p>DevOps Lead · <code>4+ years running infrastructure as code</code></p>
+<p>Cloud Platform Engineer · <code>2.5+ years in DevOps, 4+ years in software</code></p>
 
 <p>
   <a href="https://linkedin.com/in/mertemr"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
   <a href="https://mertemr.com"><img alt="Website" src="https://img.shields.io/badge/mertemr.com-000000?style=flat-square&logo=todoist&logoColor=white" /></a>
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2F80ED&center=true&vCenter=true&width=560&lines=Cloud+Infrastructure+%26+IaC;CI%2FCD+%26+Automation;Platform+Engineering;DevSecOps+%26+Observability" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2F80ED&center=true&vCenter=true&width=560&lines=Cloud+Infrastructure+%26+IaC;CI%2FCD+%26+Automation;Platform+Engineering;DevSecOps+%26+Observability;AI+Platform+%26+MCP" alt="Typing SVG" />
 
 </div>
 
 ## Profile
 
-DevOps engineer working across individual contribution and technical leadership, responsible for cloud infrastructure decisions as well as hands-on implementation. Core areas: cloud migrations, systems administration, cloud architecture design, cost optimization, and CI/CD automation, built on Terraform and GitHub Actions.
+The only platform engineer for a 10-person R&D team, making the cloud infrastructure decisions and doing the hands-on implementation. I own AWS infrastructure, CI/CD, repository governance across 75+ repositories, identity and secrets management, and the company's AI platform, from MCP integrations to self-hosted LLMs. Core areas: cloud migrations, systems administration, cost optimization, and CI/CD automation, built on Terraform and GitHub Actions.
 
 
 ## Platform Narrative
