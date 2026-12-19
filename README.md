@@ -17,6 +17,15 @@
 The only platform engineer for a 10-person R&D team, making the cloud infrastructure decisions and doing the hands-on implementation. I own AWS infrastructure, CI/CD, repository governance across 75+ repositories, identity and secrets management, and the company's AI platform, from MCP integrations to self-hosted LLMs. Core areas: cloud migrations, systems administration, cost optimization, and CI/CD automation, built on Terraform and GitHub Actions.
 
 
+## Open source
+
+- [hcp-to-s3-migration](https://github.com/mertemr/hcp-to-s3-migration): migrates Terraform state from HCP Terraform to an S3 backend (native lockfile, KMS, least-privilege roles), runnable end to end on a local AWS emulator.
+- [infisical-mcp-extended](https://github.com/mertemr/infisical-mcp-extended): unofficial MCP server for administering a secrets manager, with 154 tools covering secrets, projects, roles, machine identities, syncs, rotations and KMS.
+- [claude-skills](https://github.com/mertemr/claude-skills): Claude Code plugins for working as a one-person platform team: planning, building, proving and shipping changes, container/IaC/CI infra, and coordinating parallel sessions.
+- [aws-console-classic](https://github.com/mertemr/aws-console-classic): userscript that restores the classic AWS Console look, with light and dark modes and auto-updates.
+- [chsmartbulb](https://github.com/mertemr/chsmartbulb): replacement for the discontinued CHSmartBulb app (Android, Linux, Windows, CLI and Python library) for BL08A Bluetooth speaker bulbs, built on a reverse-engineered protocol.
+
+
 ## Platform Narrative
 
 A platform shouldn't stop at "it deploys." It should carry infrastructure from a Terraform plan to a monitored, cost-aware production service through a controlled path:
@@ -54,19 +63,19 @@ A platform shouldn't stop at "it deploys." It should carry infrastructure from a
 
 Cloud & Infrastructure:
 
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat-square&logo=amazon-aws&logoColor=white) ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![HCP](https://img.shields.io/badge/HCP-000000?style=flat-square&logo=hashicorp&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=flat-square&logo=terraform&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat-square&logo=amazon-aws&logoColor=white) ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![HCP](https://img.shields.io/badge/HCP-000000?style=flat-square&logo=hashicorp&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=flat-square&logo=terraform&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white)
 
 CI/CD & Delivery:
 
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=flat-square&logo=githubactions&logoColor=white) ![Amazon ECS](https://img.shields.io/badge/Amazon%20ECS-FF9900?style=flat-square&logo=amazonecs&logoColor=white) ![AWS Lambda](https://img.shields.io/badge/AWS%20Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white) ![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square&logo=argo&logoColor=white) ![FluxCD](https://img.shields.io/badge/FluxCD-5468FF?style=flat-square&logo=flux&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=flat-square&logo=githubactions&logoColor=white) ![Amazon ECS](https://img.shields.io/badge/Amazon%20ECS-FF9900?style=flat-square&logo=amazonecs&logoColor=white) ![AWS Lambda](https://img.shields.io/badge/AWS%20Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
 
 Security & Governance:
 
-![Gitleaks](https://img.shields.io/badge/Gitleaks-000000?style=flat-square) ![IAM](https://img.shields.io/badge/IAM-Least--Privilege-FF9900?style=flat-square&logo=amazon-aws&logoColor=white) ![HashiCorp Vault](https://img.shields.io/badge/Vault-FFEC6E?style=flat-square&logo=vault&logoColor=black) ![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=trivy&logoColor=white) ![Snyk](https://img.shields.io/badge/Snyk-4C4A73?style=flat-square&logo=snyk&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Gitleaks](https://img.shields.io/badge/Gitleaks-000000?style=flat-square) ![IAM](https://img.shields.io/badge/IAM-Least--Privilege-FF9900?style=flat-square&logo=amazon-aws&logoColor=white) ![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=trivy&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
 Observability & Cost:
 
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) ![CloudWatch](https://img.shields.io/badge/CloudWatch-FF9900?style=flat-square&logo=amazon-aws&logoColor=white) ![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) ![CloudWatch](https://img.shields.io/badge/CloudWatch-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)
 
 Languages & Automation:
 
