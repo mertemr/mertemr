@@ -61,23 +61,11 @@ A Kubernetes platform run from Git with Argo CD. Prometheus metrics decide wheth
 
 At work
 
-<img alt="AWS" src="https://img.shields.io/badge/AWS-30363d?style=flat-square" />
-<img alt="Terraform" src="https://img.shields.io/badge/Terraform-30363d?style=flat-square&logo=terraform&logoColor=white" />
-<img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-30363d?style=flat-square&logo=githubactions&logoColor=white" />
-<img alt="Docker" src="https://img.shields.io/badge/Docker-30363d?style=flat-square&logo=docker&logoColor=white" />
-<img alt="Docker Bake" src="https://img.shields.io/badge/Docker%20Bake-30363d?style=flat-square&logo=docker&logoColor=white" />
-<img alt="Prometheus" src="https://img.shields.io/badge/Prometheus-30363d?style=flat-square&logo=prometheus&logoColor=white" />
-<img alt="Grafana" src="https://img.shields.io/badge/Grafana-30363d?style=flat-square&logo=grafana&logoColor=white" />
-<img alt="Linux" src="https://img.shields.io/badge/Linux-30363d?style=flat-square&logo=linux&logoColor=white" />
-<img alt="Python" src="https://img.shields.io/badge/Python-30363d?style=flat-square&logo=python&logoColor=white" />
-<img alt="Bash" src="https://img.shields.io/badge/Bash-30363d?style=flat-square&logo=gnubash&logoColor=white" />
+![AWS](https://img.shields.io/badge/AWS-30363d?style=flat-square) ![Terraform](https://img.shields.io/badge/Terraform-30363d?style=flat-square&logo=terraform&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-30363d?style=flat-square&logo=githubactions&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-30363d?style=flat-square&logo=docker&logoColor=white) ![Docker Bake](https://img.shields.io/badge/Docker%20Bake-30363d?style=flat-square&logo=docker&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-30363d?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-30363d?style=flat-square&logo=grafana&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-30363d?style=flat-square&logo=linux&logoColor=white) ![Python](https://img.shields.io/badge/Python-30363d?style=flat-square&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-30363d?style=flat-square&logo=gnubash&logoColor=white)
 
 In the projects above
 
-<img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-30363d?style=flat-square&logo=kubernetes&logoColor=white" />
-<img alt="Argo CD" src="https://img.shields.io/badge/Argo%20CD-30363d?style=flat-square&logo=argo&logoColor=white" />
-<img alt="Helm" src="https://img.shields.io/badge/Helm-30363d?style=flat-square&logo=helm&logoColor=white" />
-<img alt="Trivy" src="https://img.shields.io/badge/Trivy-30363d?style=flat-square&logo=trivy&logoColor=white" />
+![Kubernetes](https://img.shields.io/badge/Kubernetes-30363d?style=flat-square&logo=kubernetes&logoColor=white) ![Argo CD](https://img.shields.io/badge/Argo%20CD-30363d?style=flat-square&logo=argo&logoColor=white) ![Helm](https://img.shields.io/badge/Helm-30363d?style=flat-square&logo=helm&logoColor=white) ![Trivy](https://img.shields.io/badge/Trivy-30363d?style=flat-square&logo=trivy&logoColor=white)
 
 ## Off the clock
 
