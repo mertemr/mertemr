@@ -1,91 +1,92 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
+  <img alt="A night sky where Provision, Build, Deploy, Observe and Optimize form a constellation, above a small vineyard, a telescope and a cat" src="assets/banner-light.svg" width="100%" />
+</picture>
 
-<h3>Mert Emir</h3>
-<p>Cloud Platform Engineer · <code>2.5+ years in DevOps, 4+ years in software</code></p>
+# Mert Emirimam
 
-<p>
-  <a href="https://linkedin.com/in/mertemr"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://mertemr.com"><img alt="Website" src="https://img.shields.io/badge/mertemr.com-000000?style=flat-square&logo=todoist&logoColor=white" /></a>
-</p>
+**DevOps & Cloud Platform Engineer** · [LinkedIn](https://linkedin.com/in/mertemr) · [mertemr.com](https://mertemr.com)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2F80ED&center=true&vCenter=true&width=560&lines=Cloud+Infrastructure+%26+IaC;CI%2FCD+%26+Automation;Platform+Engineering;DevSecOps+%26+Observability;AI+Platform+%26+MCP" alt="Typing SVG" />
+I run AWS infrastructure and delivery for a 10-person R&D team as its only platform engineer. Most of my work is turning a repeated operational problem into a default: a Terraform module, a reusable workflow or a repository rule that developers get without asking. 2.5+ years in DevOps, 4+ years in software.
 
-</div>
+## Selected work
 
-## Profile
+<table>
+  <tr>
+    <td width="50%" valign="top">
 
-The only platform engineer for a 10-person R&D team, making the cloud infrastructure decisions and doing the hands-on implementation. I own AWS infrastructure, CI/CD, repository governance across 75+ repositories, identity and secrets management, and the company's AI platform, from MCP integrations to self-hosted LLMs. Core areas: cloud migrations, systems administration, cost optimization, and CI/CD automation, built on Terraform and GitHub Actions.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/aws-dark.svg" />
+  <img alt="An organization with service control policies over three units: Security with log-archive, Infrastructure with shared-services, Workloads with dev and prod" src="assets/aws-light.svg" width="100%" />
+</picture>
 
+**[aws-platform-starter](https://github.com/mertemr/aws-platform-starter)**<br>
+A multi-account AWS landing zone and an ECS Fargate platform in Terraform. CI applies every stack on a local AWS emulator, deploys the app twice and checks that the guardrails really deny.
 
-## Platform Narrative
+<a href="https://github.com/mertemr/aws-platform-starter/actions/workflows/integration.yml?query=branch%3Amain+event%3Apush"><img alt="integration status" src="https://github.com/mertemr/aws-platform-starter/actions/workflows/integration.yml/badge.svg?branch=main&event=push" /></a>
 
-A platform shouldn't stop at "it deploys." It should carry infrastructure from a Terraform plan to a monitored, cost-aware production service through a controlled path:
+</td>
+    <td width="50%" valign="top">
 
-**Provision -> Build -> Deploy -> Observe -> Optimize**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/k8s-dark.svg" />
+  <img alt="Share of traffic on the new version: a good release goes from 20 to 60 to 100 percent, a bad release is rolled back at 20 percent" src="assets/k8s-light.svg" width="100%" />
+</picture>
 
-- **Provision:** VPCs, ECS/Fargate, RDS, and IAM defined through versioned Terraform modules pulled from a private registry, across a multi-account AWS Organizations setup with centralized SSO.
-- **Build:** Services built through Docker Bake and matrix/multi-platform GitHub Actions pipelines, running in parallel instead of one long serial job.
-- **Deploy:** GitHub Actions ships through ECR to ECS Fargate, with blue-green/canary rollouts, environment-gated approvals from staging to production, and automated rollback on failed health checks.
-- **Observe:** Prometheus and Grafana cover the stack, with CloudWatch as the first place I check when something breaks.
-- **Optimize:** RDS Reserved Instances, Savings Plans, and right-sized Fargate tasks keep a recurring FinOps pass grounded in real usage.
+**[k8s-gitops-platform](https://github.com/mertemr/k8s-gitops-platform)**<br>
+A Kubernetes platform run from Git with Argo CD. Prometheus metrics decide whether a new version is promoted or rolled back. CI ships a good and a bad release to prove it.
 
+<a href="https://github.com/mertemr/k8s-gitops-platform/actions/workflows/ci.yml?query=branch%3Amain+event%3Apush"><img alt="ci status" src="https://github.com/mertemr/k8s-gitops-platform/actions/workflows/ci.yml/badge.svg?branch=main&event=push" /></a>
 
-## Status panel
+</td>
+  </tr>
+</table>
 
-| | |
-|---|---|
-| 🏗️ **Infra as code** | 100% Terraform, private module registry, no console click-ops |
-| 🚀 **Deploy pipeline** | GitHub Actions -> Docker Bake -> ECR -> ECS Fargate |
-| 🔐 **Security posture** | Least-privilege IAM, layered Security Groups, Gitleaks scanning on every repo |
-| 📈 **Observability** | Prometheus + Grafana on ECS/EFS, unmonitored infra doesn't count as production to me |
-| 💰 **Cost discipline** | RDS Reserved Instances, Savings Plans, right-sized Fargate tasks |
-| 🏢 **AWS accounts** | Multi-account landing zone via AWS Organizations, centralized SSO |
+- **[hcp-to-s3-migration](https://github.com/mertemr/hcp-to-s3-migration):** scripts and a guide for moving Terraform state from HCP Terraform to S3, with locking, encryption, least-privilege roles and a way back.
+- **[infisical-mcp-extended](https://github.com/mertemr/infisical-mcp-extended):** a Python MCP server with 154 tools for administering a secrets manager.
+- **[claude-skills](https://github.com/mertemr/claude-skills):** the plugins I use to plan, build, check and ship changes with AI coding agents.
 
-## Track record
+## What I do at work
 
-- Migrated on-prem/VPS workloads to AWS and broke a monolith into containerized microservices running on ECS/Fargate
-- Retired legacy pipelines in favor of GitHub Actions, with reusable workflows shared across repos
-- Built blue-green/canary deployment flows with environment-gated approvals (staging -> production) and automated rollback on failed health checks
-- Set up matrix/multi-platform GitHub Actions builds and Docker Bake multi-target builds running in parallel
-- Stood up a multi-account AWS Organization with centralized SSO
-- Maintain a private Terraform module registry so infra changes stay reviewable, versioned, and consistent across environments
+- **Architecture:** splitting a monolith into containerized microservices, from the plan and the code to the infrastructure they run on.
+- **Delivery:** reusable GitHub Actions workflows, container builds defined as code, and blue-green and canary releases with an approval between staging and production. Build time went from 10+ minutes to 2–3.
+- **Infrastructure:** AWS in Terraform through a private module registry, and a migration of 8 servers to ECS Fargate and EC2.
+- **Platform standards:** rulesets, branch protection, security scanning and review gates across 75+ repositories.
+- **Identity and access:** central single sign-on, least-privilege IAM and a self-hosted secrets manager.
+- **Observability:** metrics, dashboards and alerts with Prometheus, Grafana and CloudWatch.
+- **Cost optimization:** commitment planning, right-sizing, Spot capacity and cost allocation tags.
+- **AI platform:** an MCP gateway with single sign-on, custom MCP servers and self-hosted LLMs.
 
-### Stack
+## Tools
 
-Cloud & Infrastructure:
+At work
 
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat-square&logo=amazon-aws&logoColor=white) ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![HCP](https://img.shields.io/badge/HCP-000000?style=flat-square&logo=hashicorp&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=flat-square&logo=terraform&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white)
+<img alt="AWS" src="https://img.shields.io/badge/AWS-30363d?style=flat-square" />
+<img alt="Terraform" src="https://img.shields.io/badge/Terraform-30363d?style=flat-square&logo=terraform&logoColor=white" />
+<img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-30363d?style=flat-square&logo=githubactions&logoColor=white" />
+<img alt="Docker" src="https://img.shields.io/badge/Docker-30363d?style=flat-square&logo=docker&logoColor=white" />
+<img alt="Docker Bake" src="https://img.shields.io/badge/Docker%20Bake-30363d?style=flat-square&logo=docker&logoColor=white" />
+<img alt="Prometheus" src="https://img.shields.io/badge/Prometheus-30363d?style=flat-square&logo=prometheus&logoColor=white" />
+<img alt="Grafana" src="https://img.shields.io/badge/Grafana-30363d?style=flat-square&logo=grafana&logoColor=white" />
+<img alt="Linux" src="https://img.shields.io/badge/Linux-30363d?style=flat-square&logo=linux&logoColor=white" />
+<img alt="Python" src="https://img.shields.io/badge/Python-30363d?style=flat-square&logo=python&logoColor=white" />
+<img alt="Bash" src="https://img.shields.io/badge/Bash-30363d?style=flat-square&logo=gnubash&logoColor=white" />
 
-CI/CD & Delivery:
+In the projects above
 
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=flat-square&logo=githubactions&logoColor=white) ![Amazon ECS](https://img.shields.io/badge/Amazon%20ECS-FF9900?style=flat-square&logo=amazonecs&logoColor=white) ![AWS Lambda](https://img.shields.io/badge/AWS%20Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white) ![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square&logo=argo&logoColor=white) ![FluxCD](https://img.shields.io/badge/FluxCD-5468FF?style=flat-square&logo=flux&logoColor=white)
-
-Security & Governance:
-
-![Gitleaks](https://img.shields.io/badge/Gitleaks-000000?style=flat-square) ![IAM](https://img.shields.io/badge/IAM-Least--Privilege-FF9900?style=flat-square&logo=amazon-aws&logoColor=white) ![HashiCorp Vault](https://img.shields.io/badge/Vault-FFEC6E?style=flat-square&logo=vault&logoColor=black) ![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=trivy&logoColor=white) ![Snyk](https://img.shields.io/badge/Snyk-4C4A73?style=flat-square&logo=snyk&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-
-Observability & Cost:
-
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) ![CloudWatch](https://img.shields.io/badge/CloudWatch-FF9900?style=flat-square&logo=amazon-aws&logoColor=white) ![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white)
-
-Languages & Automation:
-
-![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white) ![Bash](https://img.shields.io/badge/bash-%234EAA25.svg?style=flat-square&logo=gnubash&logoColor=white)
-
-### GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mertemr&theme=transparent&hide_border=true" alt="GitHub Streak" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/github/followers/mertemr?style=flat-square&label=Followers" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/mertemr?style=flat-square&label=Stars" alt="Stars" />
-</p>
+<img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-30363d?style=flat-square&logo=kubernetes&logoColor=white" />
+<img alt="Argo CD" src="https://img.shields.io/badge/Argo%20CD-30363d?style=flat-square&logo=argo&logoColor=white" />
+<img alt="Helm" src="https://img.shields.io/badge/Helm-30363d?style=flat-square&logo=helm&logoColor=white" />
+<img alt="Trivy" src="https://img.shields.io/badge/Trivy-30363d?style=flat-square&logo=trivy&logoColor=white" />
 
 ## Off the clock
 
-A small vineyard, the stray cats around it, and a telescope out whenever the sky's clear. R.I.P. Sufle, the calmest cat in the vineyard 🐈
+I like rescuing things that were left behind. Most of my side projects start with a device or an app that stopped doing what I want:
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mertemr&color=blue&style=flat-square" alt="Profile views" />
-</p>
+- A Bluetooth bulb whose app died, so I worked out its protocol and [wrote a new one](https://github.com/mertemr/chsmartbulb). It does thunderstorms now.
+- A [speaker](https://github.com/mertemr/z407-plasma-remote) I can turn up from my desktop, and a [modem](https://github.com/mertemr/td-w9970-modem-metrics-exporter) with its own Grafana dashboard.
+- [Phonocle](https://mertemr.github.io/phonocle-releases/), which turns an Android phone into a PC webcam over Wi-Fi.
+- A screen magnifier with [a separate zoom for each monitor](https://github.com/mertemr/BetterMagnifier).
+- The [old AWS Console look](https://github.com/mertemr/aws-console-classic), because I missed the orange buttons.
+
+Away from the keyboard: photography (I even wrote a [long exposure camera](https://github.com/mertemr/long-exposure-camera)), a telescope out whenever the sky's clear, and a small hobby vineyard with a few cacti and the stray cats around it. R.I.P. Sufle, the calmest cat in the vineyard 🐈
